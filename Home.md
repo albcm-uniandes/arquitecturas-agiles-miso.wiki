@@ -1,4 +1,4 @@
-Welcome to the arquitecturas-agiles-miso wiki!
+## Proyecto de arquitectura Clínica ABC
 
 | Nombre| Correo |
 |-----------------|----------------------|
