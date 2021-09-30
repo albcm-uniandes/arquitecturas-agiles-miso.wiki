@@ -53,14 +53,22 @@ those are the properties for each connection object
 
 ### In case you want to connect to mongo Atlas via cluster,
 
-1. You must check the connection metrics of your cluster.
-
-
+1. You should check the connection metrics of your cluster.You must verify that this is your ip 
+<img width="1664" alt="Captura de Pantalla 2021-09-29 a la(s) 9 58 37 p  m" src="https://user-images.githubusercontent.com/78800255/135379384-d314cf97-3161-4b03-b3b9-7a7f592eb7c9.png">
 
 
 2. Copy the hosts of your metrics and concatenate them in the host property of your connection configuration to mongo example: in its connection parameters.
+Only the url of this section should be included, separated by commas.
+<img width="531" alt="Captura de Pantalla 2021-09-29 a la(s) 10 20 43 p  m" src="https://user-images.githubusercontent.com/78800255/135380844-b3e1b1cd-548d-4b86-860f-0dd831adad1a.png">
 
-host: 'cluster0-shard-00-00.ksccs.mongodb.net,cluster0-shard-00-01.ksccs.mongodb.net,cluster0-shard-00-02.ksccs.mongodb.net'
+
+*host:* 'cluster0-shard-00-00.ksccs.mongodb.net,cluster0-shard-00-01.ksccs.mongodb.net,cluster0-shard-00-02.ksccs.mongodb.net'
+
+3. You may have an authentication error, you must verify that your user has read and write permissions.
+<img width="1660" alt="Captura de Pantalla 2021-09-29 a la(s) 10 27 58 p  m" src="https://user-images.githubusercontent.com/78800255/135382296-366f18bc-74c8-4cbd-8de8-13e07942fcc2.png">
+
+this error may also be due to not adding the *authSource* attribute in the configuration json. 
+
 
 ## Example Code
 
