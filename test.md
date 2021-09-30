@@ -51,9 +51,12 @@ those are the properties for each connection object
 | secondaryPreferred | In most situations, operations read from secondary members but if no secondary members are available, operations read from the primary. |
 | nearest            | Operations read from member of the replica set with the least network latency, irrespective of the member’s type.                       |
 
-In case you want to connect to mongo Atlas via cluster,
+### In case you want to connect to mongo Atlas via cluster,
 
 1. You must check the connection metrics of your cluster.
+
+
+
 
 2. Copy the hosts of your metrics and concatenate them in the host property of your connection configuration to mongo example: in its connection parameters.
 
